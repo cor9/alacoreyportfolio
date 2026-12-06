@@ -1,21 +1,9 @@
-# Corey Ralston — Photography & Visual Storytelling
+# Corey Ralston professional portfolio
 
-A responsive static portfolio featuring all 63 supplied images, a category filter, keyboard-accessible image viewer, original-image links, and a magazine cover PDF. Original photographs are retained; optimized WebP copies keep the gallery lighter. No packages, build step, external fonts, or API keys are needed.
+Static HTML, CSS, and JavaScript for GitHub Pages. No installation or build step is required.
 
-## Local development
+The homepage links to four independent application pages: `ai/`, `photography/`, `writing-film-performance/`, and `leadership-education/`. The résumé and approved work samples live in `samples/`. Root-level original photographs, their optimized copies in `assets/`, and the magazine PDF keep their established URLs.
 
-From the repository root:
+Run `python3 -m http.server 8000` from the repository root to review locally. On the photography page, check all filters, lightbox navigation, Escape, focus return, and the original-image links after gallery changes. Gallery titles and image dimensions are recorded in `photos.json`.
 
-```bash
-python3 -m http.server 8000 --bind 0.0.0.0
-```
-
-Open the site with a browser through your local development tooling. Edit `index.html`, `styles.css`, and `script.js`. The gallery is included in the HTML so images remain accessible without JavaScript. `photos.json` records image titles, categories, source files, and dimensions; update the HTML cards and the original-file mapping in `script.js` together when changing the collection.
-
-## GitHub Pages
-
-GitHub Pages is configured to deploy from the `main` branch and `/` (root). Push changes to `main` to publish automatically. Under **Settings → Pages → Build and deployment**, keep **Deploy from a branch**, branch **main**, and folder **/ (root)**. The `.nojekyll` file enables direct static-file hosting.
-
-Expected address after a successful deployment: `https://cor9.github.io/alacoreyportfolio/`.
-
-Before publishing, verify gallery filters, lightbox arrows/Escape, all images, original-image links, the cover PDF, and mobile layout. Photo titles are descriptive labels, not assignment metadata. All rights reserved to the respective rights holders.
+GitHub Pages deploys the root of `main`. Keep Phase One on its feature branch for review before merging.

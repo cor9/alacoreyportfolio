@@ -21,7 +21,7 @@ function showImage(index) {
   title.textContent = thumbnail.alt;
   category.textContent = card.dataset.category;
   position.textContent = `${String(current + 1).padStart(2, '0')} / ${String(visible.length).padStart(2, '0')}`;
-  original.href = encodeURIComponent(originals[card.dataset.id]);
+  original.href = new URL('../' + encodeURIComponent(originals[card.dataset.id]), document.baseURI);
 }
 filters.forEach(button => button.addEventListener('click', () => {
   filters.forEach(filter => {
@@ -59,4 +59,3 @@ image.addEventListener('touchend', event => {
   const difference = event.changedTouches[0].clientX - touchStart;
   if (Math.abs(difference) > 60) showImage(current + (difference < 0 ? 1 : -1));
 }, {passive: true});
-document.querySelector('#year').textContent = new Date().getFullYear();
